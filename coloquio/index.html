@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Tienda de Software</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Tienda de Software</h1>
+
+    <!-- Formulario para agregar aplicaciones -->
+    <form id="formulario">
+        <input type="text" id="nombre" placeholder="Nombre de la aplicación" required>
+        <input type="text" id="desarrollador" placeholder="Desarrollador" required>
+        <input type="number" id="tamano" placeholder="Tamaño (MB)" required>
+        <select id="estado">
+            <option value="Instalada">Instalada</option>
+            <option value="No instalada">No instalada</option>
+        </select>
+        <button type="submit">Agregar aplicación</button>
+    </form>
+
+    <!-- Botón para contar las instaladas -->
+    <button id="btnContar">Contar aplicaciones instaladas</button>
+    <p id="resultado"></p>
+
+    <!-- Acá se muestran las tarjetas -->
+    <div id="contenedor"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
